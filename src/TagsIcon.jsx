@@ -59,6 +59,38 @@ export const TagsIcon = ({ iconName, className }) => {
       return <Icon icon="logos:typescript-icon" className={className} />;
     case 'OpenAI':
       return <Icon icon="simple-icons:openai" className={className} />;
+    case 'Symfony':
+      return <Icon icon="simple-icons:symfony" className={className} />;
+    case 'Vue':
+      return <Icon icon="logos:vue" className={className} />;
+    case 'Astro':
+      return <Icon icon="devicon:astro" className={className} />;
+    case 'Redis':
+      return <Icon icon="logos:redis" className={className} />;
+    case 'SQL Server':
+      return <Icon icon="devicon:microsoftsqlserver" className={className} />;
+    case 'Stripe':
+      return <Icon icon="simple-icons:stripe" className={`${className} text-[#635bff]`} />;
+    case 'Pest':
+      return <Icon icon="devicon:pestphp" className={className} />;
+    case 'PHPStan':
+      return <Icon icon="vscode-icons:file-type-phpstan" className={className} />;
+    case 'Claude Code':
+      return <Icon icon="logos:claude-icon" className={className} />;
+    case 'Codex':
+      return <Icon icon="devicon:codex" className={className} />;
+    case 'Rector':
+      return <Icon icon="vscode-icons:file-type-rector" className={className} />;
+    case 'Pint':
+      return <Icon icon="tabler:wand" className={`${className} text-orange-500`} />;
+    case 'GitHub Actions':
+      return <Icon icon="logos:github-actions" className={className} />;
+    case 'Dokploy':
+      return <Icon icon="tabler:rocket" className={className} />;
+    case 'Nginx':
+      return <Icon icon="devicon:nginx" className={className} />;
+    case 'AWS':
+      return <Icon icon="simple-icons:amazonaws" className={`${className} text-[#ff9900]`} />;
   }
 };
 

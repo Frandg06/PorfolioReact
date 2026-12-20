@@ -7,16 +7,28 @@ export const Projects = ({ user }) => {
   return (
     <article className="mt-20">
       <h1 className="flex gap-2 mb-8 text-2xl  dark:text-white">
-        Projectos
+        Proyectos
         <Icon icon="solar:star-bold-duotone" className="size-8 dark:text-white/80" />
       </h1>
       {user.projects.map((item, index) => (
         <article className="grid md:grid-cols-12 gap-12 mb-6 group/project md:h-72" key={`${index}-project`}>
           <div className="relative min-h-64 md:col-span-5">
             {item.images.map((image, index) => (
-              <figure className="h-72 rounded-xl overflow-hidden" key={`${index}-project-image`}>
-                <img src={image} alt="" className="object-cover w-full h-full duration-700" />
-              </figure>
+              <a
+                href={item.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`Abrir ${item.title}`}
+                className="block h-72 rounded-xl overflow-hidden group/image"
+                key={`${index}-project-image`}
+              >
+                <img
+                  src={image}
+                  alt={item.title}
+                  loading="lazy"
+                  className="object-cover w-full h-full duration-700 ease-out group-hover/image:scale-110"
+                />
+              </a>
             ))}
           </div>
           <div className="flex flex-col justify-between w-full md:col-span-7 gap-4">
