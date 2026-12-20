@@ -198,7 +198,7 @@ export const data = {
     ],
   },
 
-  linkedin: "https://www.linkedin.com/in/francisco-diez-gutierrez-a238041b0/",
+  linkedin: "https://www.linkedin.com/in/frandiez",
   github: "https://github.com/Frandg06",
   email: "mailto:fdiez86@gmail.com",
 };
